@@ -1,0 +1,10 @@
+# CMake build
+build/
+compile_commands.json
+
+# IDE config
+.vs/
+.vscode/
+
+# Cache
+.cache/

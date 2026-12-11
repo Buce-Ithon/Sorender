@@ -9,8 +9,8 @@ include(cmake/ProjectOptions.cmake)
 
 add_subdirectory(vendor)
 add_subdirectory(Sorender)
-#add_subdirectory(SorenderParams)
-#add_subdirectory(SorenderUI)
+add_subdirectory(SorenderParams)
+add_subdirectory(SorenderUI)
 
 include(CTest)
 enable_testing()

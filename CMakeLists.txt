@@ -9,6 +9,7 @@ include(cmake/ProjectOptions.cmake)
 
 add_subdirectory(vendor)
 add_subdirectory(Sorender)
+add_subdirectory(SorenderObject)
 add_subdirectory(SorenderParams)
 add_subdirectory(SorenderUI)
 
